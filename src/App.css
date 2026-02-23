@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  /* Surface */
+  --color-surface: #f2f0f5;
+  --color-surface-card: #ffffff;
+  --color-surface-secondary: #eae8ee;
+  --color-surface-hover: #e8e6ec;
+
+  /* Text */
+  --color-text-primary: #1a1a1f;
+  --color-text-secondary: #6b6b73;
+  --color-text-muted: #8e8e96;
+
+  /* Border */
+  --color-border: #dcdce0;
+
+  /* Progress bar */
+  --color-bar-green: #34c759;
+  --color-bar-orange: #ff9500;
+  --color-bar-red: #ff3b30;
+  --color-bar-track: #dcdce0;
+
+  /* Tabs */
+  --color-tab-active-bg: #d1deff;
+  --color-tab-active-text: #2952cc;
+
+  /* Accent for icons */
+  --color-accent-claude: #d97706;
+  --color-accent-cursor: #6366f1;
+}
+
+/* Dark mode */
+.dark {
+  --color-surface: #1a1a1e;
+  --color-surface-card: #242428;
+  --color-surface-secondary: #1e1e22;
+  --color-surface-hover: #2e2e34;
+  --color-text-primary: #f0f0f4;
+  --color-text-secondary: #9a9aa2;
+  --color-text-muted: #6b6b73;
+  --color-border: #333338;
+  --color-bar-track: #333338;
+  --color-tab-active-bg: #1e3468;
+  --color-tab-active-text: #7daeff;
+  --color-accent-claude: #fbbf24;
+  --color-accent-cursor: #818cf8;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide scrollbar on tab strip */
+.tab-strip::-webkit-scrollbar { display: none; }
+.tab-strip { -ms-overflow-style: none; scrollbar-width: none; }
